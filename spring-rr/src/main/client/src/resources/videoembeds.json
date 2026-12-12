@@ -1,0 +1,17 @@
+
+{
+  "todo": "redgifs, and other image/gif sites",
+  "disablePlay": ["twitch.tv", "youtube.com/clip", "bandcamp.com", "music.apple.com", "v.redd.it"],
+
+  "embedNotWorking": ["streamin.one", "dubz.link", "streamff.co", "espn.com/video", "nbcsports.com/video"],
+
+  "embeddable": ["v.redd.it", "kick.com", "twitch.tv", "streamable.com", "bandcamp.com", "music.apple.com"],
+
+  "reactplayer": ["youtube.com", "youtu.be", "soundcloud.com", "vimeo.com", "dailymotion.com",
+    "facebook.com", "streamable.com", "mixcloud.com", "pandora.com",
+    "soundcloud.app.goo.gl", "soundcloud.com"],
+
+  "testing": ["1g5atcj", "1eui4ae", "1dvjqct", "1dxndvb", "1gh9elr", "1ffakfp", "1h7m90d", "1h8c0us", "1g4biyt",
+    "1d5kabm", "1h0nskx", "1h5wnob", "1h8z2xg"],
+  "rounduptest": "/roundups/560700"
+}

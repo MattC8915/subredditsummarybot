@@ -1,0 +1,25 @@
+{
+  "categories": [
+    {
+      "name": "announcements",
+      "title": "announcement"
+    }
+  ],
+  "day_to_post": "monday",
+  "frequency": "weekly",
+  "matchers": [
+    {
+      "display_name": "Top Posts",
+      "limit": 5
+    },
+    {
+      "category": "announcements",
+      "display_name": "Announcements",
+      "limit": 3
+    }
+  ],
+  "submission_time": 5,
+  "submission_title": "Example weekly recap",
+  "subreddit": "example_subreddit",
+  "type": "submission"
+}

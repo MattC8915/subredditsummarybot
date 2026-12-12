@@ -1,0 +1,25 @@
+{
+  "source": {
+    "repository": "praw-dev/praw",
+    "tag": "v7.8.1",
+    "commit": "9e74044827006b9e6a54a29d88ca0e90df4925e2",
+    "path": "tests/integration/cassettes/TestSubreddit.test_message.json",
+    "source_sha256": "6d280a5b2941842f4d062e80f326446111abc673fe8fb81c138afbc86e4e8bb6"
+  },
+  "interaction": {
+    "recorded_at": "2016-07-04T04:56:24",
+    "request": {
+      "method": "POST",
+      "path": "/api/compose/"
+    },
+    "response": {
+      "status": 200,
+      "body": {
+        "json": {
+          "errors": []
+        }
+      },
+      "body_sha256": "d42651e7bf421a6c15d81f8098dca83f9e95c73d8d2a790df9bc7b953e79f8dd"
+    }
+  }
+}

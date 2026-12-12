@@ -1,0 +1,28 @@
+{
+  "properties": [
+    {
+      "name": "base.url",
+      "type": "java.lang.String",
+      "description": "The domain name of this website."
+    },
+    {
+      "name": "encrypt.password",
+      "type": "java.lang.String",
+      "description": "Password to use when encrypting oauth unique user id."
+    },
+    {
+      "name": "captcha.secret",
+      "type": "java.lang.String",
+      "description": "The secret key for google recaptcha."
+    },
+    {
+      "name": "reddit.client.secret",
+      "type": "java.lang.String",
+      "description": "The client secret for reddit oauth."
+    },
+    {
+      "name": "reddit.client.id",
+      "type": "java.lang.String",
+      "description": "The client id for reddit oauth."
+    }
+  ] }

@@ -1,0 +1,46 @@
+{
+  "categories": [
+    {
+      "flair": "Showoff saturday",
+      "name": "showoff_sat_js"
+    },
+    {
+      "flair": "Askjs",
+      "name": "askjs_js",
+      "title": "[Askjs], [Ask js]"
+    }
+  ],
+  "day_to_post": "monday",
+  "frequency": "weekly",
+  "matchers": [
+    {
+      "display_name": "Top Posts",
+      "limit": 10
+    },
+    {
+      "display_name": "Most Commented Posts",
+      "limit": 5,
+      "sort": "comments"
+    },
+    {
+      "category": "askjs_js",
+      "display_name": "Top Ask JS",
+      "limit": 3
+    },
+    {
+      "category": "showoff_sat_js",
+      "display_name": "Top Showoffs",
+      "limit": 3,
+      "type": "comments"
+    },
+    {
+      "display_name": "Top Comments",
+      "limit": 5,
+      "type": "comments"
+    }
+  ],
+  "submission_time": 5,
+  "submission_title": "Your /r/javascript recap",
+  "subreddit": "javascript",
+  "type": "submission"
+}

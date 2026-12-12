@@ -1,0 +1,12 @@
+/.gradle/
+/build/
+/.verification/
+/node_modules/
+/src/main/client/node_modules/
+/src/main/client/build/
+.env
+.env.*
+!.env.example
+*.log
+.eslintcache
+.DS_Store

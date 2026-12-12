@@ -1,0 +1,20 @@
+{
+  "categories": [],
+  "day_to_post": "friday",
+  "frequency": "weekly",
+  "matchers": [
+    {
+      "display_name": "Top 10 Posts",
+      "limit": 10
+    },
+    {
+      "display_name": "Top 7 Discussions",
+      "limit": 7,
+      "sort": "comments"
+    }
+  ],
+  "reply_thread_author": "AutoModerator",
+  "reply_thread_title": "Weekend Fluff / Linux in the Wild Thread",
+  "subreddit": "linux",
+  "type": "comment"
+}
